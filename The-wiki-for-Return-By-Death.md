@@ -1,6 +1,6 @@
 Welcome to the Return-By-Death wiki!
 
-Hello. I am Anas. I am the developer of this mod, when you die this mod will play a custom sound from the anime.
+Hello. I am Anas. I am the developer of this mod, when you die this mod will play a custom return by death sound from the anime.
 
 I WILL NOT WORK ON THIS MOD ANYMORE FOR PERSONAL REASONS (and because of my other mod). THIS MOD IS UNFINISHED, IT WILL NOT WORK AS EXPECTED BECAUSE I BUILT ON HALF OF THE EXPECTED MOD. IF YOU CAN FINISH THE MOD THEN CONTACT ME ON DISCORD, MY USERNAME IS r.1.2.mca
 
